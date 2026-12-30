@@ -1,0 +1,8 @@
+// SPDX-FileCopyrightText: 2026 Kelyn <kelyn.njeri@gmail.com>
+//
+// SPDX-License-Identifier: Apache-2.0
+
+// Placeholder: step 4.
+//
+// The number of every system call. The only code the kernel and user programs
+// share. Keep it in step with docs/syscalls.md.
